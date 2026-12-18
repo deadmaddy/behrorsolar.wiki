@@ -1,1 +1,1 @@
-[_Footer.md](https://github.com/user-attachments/files/36526137/_Footer.md)
+Maintained by [Behror Solar](https://behrorsolar.in/), Tata Power Solaroof channel partner in Behror and Neemrana, Rajasthan. Data verified 17 December 2026. Always confirm current subsidy rules on the [PM Surya Ghar National Portal](https://pmsuryaghar.gov.in/).
